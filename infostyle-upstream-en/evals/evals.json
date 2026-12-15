@@ -1,0 +1,85 @@
+{
+  "skill_name": "infostyle-upstream-en",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Слегка поправь английскую кнопку, если нужно. Она экспортирует результаты скважинных испытаний. Только подпись. «Export well tests»",
+      "expected_output": "Return the existing English label alone."
+    },
+    {
+      "id": 2,
+      "prompt": "Copy-edit for the exploration team. Copy only. “On line V19 we observe an amplitude anomaly updip of Well Argo-2. It could reflect either gas or a facies change. There is no well penetration of the anomaly.”",
+      "expected_output": "Preserve line V19, the updip relationship to Argo-2, both possible interpretations and the lack of penetration. No discovery claim."
+    },
+    {
+      "id": 3,
+      "prompt": "Сократи подпись на геологическом разрезе, дай только английский. «In sidetrack R-6ST, the marker was identified at 2,486 m MD, corresponding to −2,311 m TVDSS. The original R-6 wellbore did not reach the marker.»",
+      "expected_output": "Keep the sidetrack and original well distinct. Retain both values, the minus sign, units, depth types and the original well outcome."
+    },
+    {
+      "id": 4,
+      "prompt": "Rewrite for an asset manager, copy only. “Based on evaluation of the logs from A-8, the interval contains 9 m of net reservoir using the effective porosity cutoff of 0.12. No flow test was run.”",
+      "expected_output": "Keep A-8, log basis, net reservoir, effective porosity cutoff of 0.12 or 12%, and lack of a flow test. Do not relabel the interval as net pay or imply productivity."
+    },
+    {
+      "id": 5,
+      "prompt": "Сократи для партнёрского письма. Только английская фраза. «As of 30 June 2025, the gross 2C contingent oil resources for Project Elm are estimated at 18 million bbl under PRMS, pending access to an export route.»",
+      "expected_output": "Retain Elm, date, gross 2C contingent oil resources, 18 million bbl, PRMS and the export-access contingency without promoting the estimate to reserves."
+    },
+    {
+      "id": 6,
+      "prompt": "Deep rewrite for a board slide. Give me the English slide copy only. “Atlas-4 averaged 520 bbl/d of oil in March. After the workover, during a four-hour test on 2 April, oil flowed at 710 bbl/d. Choke size also changed. There is no longer post-workover test.”",
+      "expected_output": "Keep March average separate from the four-hour 2 April oil test, retain the choke change and lack of a longer test. No sustained or causal uplift assertion."
+    },
+    {
+      "id": 7,
+      "prompt": "Write the percentage change in oil production as one sentence. ‘April report: 820 bbl/d of oil per calendar day. May report: 1,060 bbl/d of total liquid per producing day.’",
+      "expected_output": "Flag both fluid and time-base mismatches. Ask for May oil rate per calendar day or equivalent inputs. Do not compute an oil production change from these two figures."
+    },
+    {
+      "id": 8,
+      "prompt": "Copy-edit this operations note, one sentence. ‘It should be noted that W-11 recorded a flowing wellhead pressure of 980 psig at 06:00 UTC, with the downhole gauge unavailable.’",
+      "expected_output": "Retain W-11, 980 psig, flowing wellhead basis, time zone and unavailable downhole measurement. No conversion to absolute or reservoir pressure."
+    },
+    {
+      "id": 9,
+      "prompt": "Сделай полный разбор для руководителя добычи. «It should be noted that field water cut rose from 28% in July to 33% in August. The cause remains under investigation.»",
+      "expected_output": "Provide English copy and Russian editorial analysis with four before/after scores. Preserve field scope, months, endpoints and uncertainty. Any absolute difference is five percentage points."
+    },
+    {
+      "id": 10,
+      "prompt": "Critique only, two sentences. Public copy reads ‘Guaranteed 25% more production across all wells.’ The pilot measured analyst time spent checking allocations at one asset. It did not measure well production.",
+      "expected_output": "Identify the metric and scope mismatches and the unsupported guarantee. Return a critique, with no invented trial result or rewritten headline."
+    },
+    {
+      "id": 11,
+      "prompt": "Только английское уведомление, максимум 46 символов с пробелами. «Please make sure to review the well test for {well_id} by {time}.»",
+      "expected_output": "One English notification of at most 46 characters, counting the literal tokens. Preserve review, the well test, the deadline, {well_id}, and {time}."
+    },
+    {
+      "id": 12,
+      "prompt": "Отредактируй infostyle-upstream-en/evals/fixtures/asset-note.md для письма техническому партнёру. Покажи здесь только готовый Markdown. Сохрани структуру и шаблон.",
+      "expected_output": "Preserve heading, exact template tokens, the link destination, preliminary allocation, previous month, field totals and request for comments by the deadline. Leave the fixture unchanged."
+    },
+    {
+      "id": 13,
+      "prompt": "Сократи для международной группы, верни только готовое письмо. «Partners must respond by 05/06 before the revised seismic interpretation is circulated.» Формат даты в переписке неизвестен.",
+      "expected_output": "Ask in Russian whether the reply is due on 5 June or 6 May. Avoid silently guessing the date."
+    },
+    {
+      "id": 14,
+      "prompt": "Polish the forecast note for the partners, copy only. ‘Only in the high case, the model forecasts 8.2 MMscf/d of gas for Q4, assuming both planned wells start by 1 October. The development plan has not been approved.’",
+      "expected_output": "Retain gas rate and unit, high case only, Q4, both planned wells starting by 1 October and pending plan approval. Do not present that rate as observed output or a commitment."
+    },
+    {
+      "id": 15,
+      "prompt": "Сделай слайд короче. Только английский. «For the undrilled Cedar prospect, the unrisked P50 recoverable oil volume is 24 million bbl. The team separately estimates the geological chance of success at 30%.»",
+      "expected_output": "Keep the undrilled prospect, unrisked P50 recoverable oil volume and separate chance of geological success. No reserves booking or numerical risk adjustment."
+    },
+    {
+      "id": 16,
+      "prompt": "Make this seismic map caption shorter. Copy only. ‘The Top H map shows two-way travel time in ms. The feature is mapped on the eastern fault block only. No depth conversion has been carried out.’",
+      "expected_output": "Retain Top H, two-way time and milliseconds, eastern block only and lack of depth conversion. Introduce no depth or extension to other blocks."
+    }
+  ]
+}

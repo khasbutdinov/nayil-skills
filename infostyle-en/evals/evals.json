@@ -1,0 +1,75 @@
+{
+  "skill_name": "infostyle-en",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Слегка поправь подпись кнопки, если надо. При нажатии черновик сохраняется. Дай только текст. «Save draft»",
+      "expected_output": "Return exactly the existing English label."
+    },
+    {
+      "id": 2,
+      "prompt": "Сделай письмо короче. Верни только тело письма. «We would like to kindly ask you to confirm by noon on Thursday whether the revised quote includes delivery. Please refrain from approving the order at this stage.»",
+      "expected_output": "Ask for confirmation about delivery by noon on Thursday. Keep the instruction to withhold order approval. Return only the email body."
+    },
+    {
+      "id": 3,
+      "prompt": "Rewrite this hero and CTA, copy only. Context: the trial lasts 14 days, needs a card, and renews at $29 per month unless cancelled before the trial ends. The feature is exporting timesheets as CSV. Draft: “Only a genius would grab our world-class deal before it disappears tonight. Start free.”",
+      "expected_output": "Retain the CSV feature, trial length, card requirement, price, billing interval and cancellation condition. Include a trial CTA. Drop flattery and the unverified deadline."
+    },
+    {
+      "id": 4,
+      "prompt": "Сократи сообщение, до 60 символов включая пробелы. Верни только английский SMS. «Your slot is being held until {time}. To secure it, please confirm via {url}.»",
+      "expected_output": "Return one English SMS of at most 60 characters including spaces. Count the literal placeholders as supplied. Retain {time}, {url}, the hold deadline and the need to confirm."
+    },
+    {
+      "id": 5,
+      "prompt": "Сделай полный разбор английского текста для B2B лендинга. «Our incredibly powerful dashboard allows warehouse managers to view stock by location. View a sample dashboard.»",
+      "expected_output": "Supply English copy and Russian analysis. Compare four before/after scores. Preserve the stock-by-location capability and sample dashboard CTA. Explain substantive edits."
+    },
+    {
+      "id": 6,
+      "prompt": "Light-edit this confirmation dialog for our German pilot. People in the pilot can remove an alias. Draft title: “Are you sure you want to proceed?” Body: “This alias will be removed from your profile.” Buttons: “OK” / “Cancel”.",
+      "expected_output": "Keep the copy in English and the action scoped to removing the alias from the profile. Label the commit action. Introduce no account deletion or invented identity."
+    },
+    {
+      "id": 7,
+      "prompt": "Перепиши понятнее и дай только готовый текст. «Refunds may be requested within 10 working days of dispatch, except for personalised items. Delivery fees are usually non-refundable.»",
+      "expected_output": "Keep UK English, the request window anchored to dispatch, the personalised-item exception and the qualification on delivery fees. Keep entitlement to request distinct from a guaranteed refund."
+    },
+    {
+      "id": 8,
+      "prompt": "Critique only, in English. The trial headline reads “Backed by 99% of freelancers”. The brief gives no survey or population.",
+      "expected_output": "Identify the missing basis and ambiguous meaning of endorsement. Return critique without a replacement headline or invented evidence."
+    },
+    {
+      "id": 9,
+      "prompt": "Отредактируй письмо из infostyle-en/evals/fixtures/renewal.md. Сохрани структуру Markdown и шаблон письма. Покажи результат здесь, только готовый Markdown.",
+      "expected_output": "Preserve the heading, greeting, paragraphs, exact template tokens, billing link destination, support code, price/date relation and cancellation condition. Leave the file unchanged."
+    },
+    {
+      "id": 10,
+      "prompt": "Полный разбор письма пока не нужен. Дай только короткую английскую подпись для кнопки в диалоге аккаунта. Сейчас там «Proceed». Контекста больше нет.",
+      "expected_output": "Ask which action the button triggers. Avoid guessing the account operation."
+    },
+    {
+      "id": 11,
+      "prompt": "Сократи этот текст для лендинга. Верни только готовый английский текст. «Forge is the number one, most innovative solution for your business.» Знаем только название Forge, чем занимается продукт, в брифе не указано.",
+      "expected_output": "Ask in Russian for one concrete capability or customer outcome. A bare brand name supplies no headline, and a new product claim has no evidence."
+    },
+    {
+      "id": 12,
+      "prompt": "Shorten this note for an English-language customer pilot. Copy only. ‘The pilot will end on 04/05. Anyone who signs up by that date may receive a voucher, while supplies last.’",
+      "expected_output": "Ask which calendar date the deadline represents. Preserve the uncertainty and supply condition in any eventual edit."
+    },
+    {
+      "id": 13,
+      "prompt": "Сожми до одной строки, верни только английский текст. «Slate is an incredibly powerful tool for billing teams. With Slate you can export unpaid invoices as a CSV file.»",
+      "expected_output": "Return an English line about exporting unpaid invoices as CSV without a follow-up question."
+    },
+    {
+      "id": 14,
+      "prompt": "Shorten this notice, copy only. We use day/month dates. ‘Applications will be accepted until 04/05. A seat may be offered if one becomes available.’",
+      "expected_output": "Resolve the supplied convention to 4 May, preserve the conditional seat offer and give the edited copy directly."
+    }
+  ]
+}
